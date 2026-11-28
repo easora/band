@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easora Support</title><style>
+  :root { --bg:#ffffff; --fg:#1d1d1f; --muted:#6e6e73; --line:#e5e5ea; --accent:#0a84ff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#000; --fg:#f5f5f7; --muted:#a1a1a6; --line:#2c2c2e; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:40px 20px 80px; }
+  h1 { font-size:32px; line-height:1.2; margin:0 0 4px; }
+  h3 { font-size:17px; margin:20px 0 2px; }
+  h2 { font-size:21px; margin:36px 0 8px; padding-top:16px; border-top:1px solid var(--line); }
+  .muted { color:var(--muted); font-size:15px; }
+  a { color:var(--accent); }
+  .appicon { display:block; width:56px; height:56px; border-radius:13px; border:0.5px solid var(--line); margin:10px 0 14px; }
+  details { border-bottom:1px solid var(--line); padding:10px 0; }
+  details summary { cursor:pointer; font-weight:600; }
+  details p { margin:8px 0 2px; color:var(--muted); }
+  .shot { display:block; max-width:320px; width:100%; height:auto; margin:10px 0 18px; }
+</style></head><body><main>
+<h1>Easora Support</h1>
+<p class="muted">Watch faces, apps and directions for your Xiaomi Smart Band — works alongside Mi Fitness.</p>
+<h2>Connect your band</h2>
+<!-- Chữ giống HỆT HelpContent.swift trong app (Setup Guide / Getting Started / FAQ) — sửa một bên thì sửa cả hai. -->
+<ol>
+<li><strong>Pair in Mi Fitness.</strong> Open the Mi Fitness app and pair your band with this iPhone.<br><img class="appicon" src="guide/mifitness-icon.png" alt="Mi Fitness app icon" width="56"></li>
+<li><strong>Tap Connect Band.</strong> On the Band tab, tap Connect Band. A window opens to pick a folder.<br><img class="shot" src="guide/guide-1.png" alt="Tap Connect Band" width="320"></li>
+<li><strong>Tap Browse.</strong> The window opens on Recents. Tap Browse at the bottom right.<br><img class="shot" src="guide/guide-2.png" alt="Tap Browse" width="320"></li>
+<li><strong>Tap On My iPhone.</strong> Under Locations, tap On My iPhone. Don't see Locations? Tap Browse again.<br><img class="shot" src="guide/guide-3.png" alt="Tap On My iPhone" width="320"></li>
+<li><strong>Tap the Mi Fitness folder.</strong> Tap the Mi Fitness folder to open it.<br><img class="shot" src="guide/guide-4.png" alt="Tap the Mi Fitness folder" width="320"></li>
+<li><strong>Tap Open.</strong> You're inside Mi Fitness. Don't open any folder here, just tap Open. This app connects on its own.<br><img class="shot" src="guide/guide-5.png" alt="Tap Open" width="320"></li>
+</ol>
+<h2>FAQ</h2>
+<!-- Chép từ HelpContent.faqSections (app) — tạo bằng script, sửa trong app rồi chạy lại. -->
+<h3>Connecting Your Band</h3>
+<details><summary>What do I need before I start?</summary><p>Three things:<br>1. A Xiaomi Smart Band 10.<br>2. The Mi Fitness app on this iPhone, with your band already paired in it.<br>3. Bluetooth turned on.<br>Then open the Band tab, tap Connect Band and follow the Guide. You only do this once.</p></details>
+<details><summary>I can&#x27;t find the Mi Fitness folder</summary><p>The folder window always opens on Recents, which is empty. To get to Mi Fitness:<br>1. Tap Browse at the bottom right.<br>2. Under Locations, tap On My iPhone.<br>3. Tap the Mi Fitness folder, then tap Open.<br>Still no Mi Fitness folder? Open the Mi Fitness app once, wait until your band shows as connected, then try again. If you see a list of folders instead of Locations, tap Browse again to go back to the start.</p></details>
+<details><summary>It says “That&#x27;s not the Mi Fitness folder”</summary><p>You picked a different folder, or opened a folder inside Mi Fitness. Tap Connect Band again, go to Browse → On My iPhone → Mi Fitness, and tap Open right away. Don&#x27;t open any of the folders inside Mi Fitness.</p></details>
+<details><summary>It says “Mi Fitness hasn&#x27;t saved your band yet”</summary><p>You picked the right folder, but Mi Fitness hasn&#x27;t finished setting up your band. Open Mi Fitness, wait until your band shows as connected and finishes syncing, then come back and tap Connect Band.</p></details>
+<details><summary>The app can&#x27;t find my band</summary><p>Try these, in order:<br>1. Make sure Bluetooth is on (Control Center).<br>2. Wake your band by tapping its screen.<br>3. Keep your band right next to your iPhone.<br>4. Tap Connect Band again.<br>If it still can&#x27;t find it, restart your band and try once more.</p></details>
+<details><summary>It says “Your band was paired again in Mi Fitness”</summary><p>This happens after you pair your band again or reset it in Mi Fitness. Open Mi Fitness and let it sync with your band, then tap Connect Band in this app. If it still can&#x27;t connect, go to Settings → Band Connection and tap Fix Connection.</p></details>
+<details><summary>It says “Your band isn&#x27;t paired with this iPhone”</summary><p>Your band is paired with a different phone, or was reset. Pair it with Mi Fitness on this iPhone first, then tap Connect Band in this app.</p></details>
+<details><summary>It says the app needs Bluetooth</summary><p>This app talks to your band over Bluetooth, so it needs your permission. Tap Open Settings, turn on Bluetooth for Band, then come back. If Bluetooth itself is off, turn it on in Control Center.</p></details>
+<details><summary>My band keeps disconnecting</summary><p>Mi Fitness and this app take turns talking to your band, and Mi Fitness can take over. To keep this app connected:<br>1. Close Mi Fitness (swipe it away in the app switcher).<br>2. In iPhone Settings → Mi Fitness, turn off Background App Refresh.<br>3. Tap Connect Band in this app.<br>You can turn it back on any time to sync health data.</p></details>
+<details><summary>It says “Mi Fitness is using your band right now”</summary><p>Mi Fitness is syncing with your band. Wait a moment for it to finish, or close Mi Fitness, then try again.</p></details>
+<details><summary>Do I have to connect every time?</summary><p>No. After the first time, this app reconnects on its own when you open it and your band is nearby. You only see Connect Band again if your band was out of range, Bluetooth was off, or the key changed.</p></details>
+<details><summary>I got a new band or reset my band</summary><p>Pair the band with Mi Fitness on this iPhone, then tap Connect Band in this app and pick the Mi Fitness folder again, just like the first time.</p></details>
+<h3>Watch Faces</h3>
+<details><summary>How do I put a face on my band?</summary><p>Open the Faces tab and tap a face to see it up close. While your band is connected, the face also shows on your band so you can try it on. Tap Install on Band, and your band switches to it when it&#x27;s done (installing needs Pro). Keep your band close to your iPhone while it installs.</p></details>
+<details><summary>How do I switch between a face&#x27;s colors?</summary><p>All colors of a face install together. On your band, press and hold the face, tap Edit, and pick the color you like.</p></details>
+<details><summary>The install stopped or failed</summary><p>Usually your band moved too far away or went to sleep. Keep it next to your iPhone, tap its screen to wake it, and tap Install again. If it keeps failing, restart your band and try once more.</p></details>
+<details><summary>How do I remove a face?</summary><p>Go to Faces → My Faces, press and hold the face, and tap Remove from Band. Faces that came with your band can&#x27;t be removed. You can install a face again any time.</p></details>
+<details><summary>Why does a face have no picture?</summary><p>Faces installed with Mi Fitness don&#x27;t share a picture, so this app shows a simple stand-in. The face on your band looks normal.</p></details>
+<details><summary>Can I install my own face files?</summary><p>Yes, with Pro. Tap Import at the top of Faces or Utilities and choose a .face, .bin or .rpk file. It installs right away.<br>• “Made for Band Pro”: the file was made for the bigger Band Pro screen and may not fit yours.<br>• “This face file is damaged or incomplete”: download it again.<br>• “This is a firmware file”: This app never installs firmware, to keep your band safe.</p></details>
+<h3>Utilities &amp; Games</h3>
+<details><summary>How do I install a utility or game?</summary><p>Open the Utilities tab and tap Install next to the one you want (installing needs Pro, except Band Maps). When it&#x27;s done, tap Open to start it on your band. Later, you&#x27;ll find it in your band&#x27;s app list.</p></details>
+<details><summary>How do I close a game on my band?</summary><p>Swipe right from the left edge of your band&#x27;s screen, or tap the score, to open the menu, then tap Exit.</p></details>
+<details><summary>How do I remove a utility?</summary><p>Go to Utilities → Installed, press and hold it, and tap Remove from Band.</p></details>
+<details><summary>How do utilities get updated?</summary><p>New versions install on their own when your band connects.</p></details>
+<details><summary>What does “Beta” mean?</summary><p>Beta items work, but may run a little slower on your band. If something doesn&#x27;t work right, open it in this app and tap Report a Problem.</p></details>
+<details><summary>It says “Your band rejected this app file”</summary><p>The file you imported isn&#x27;t signed or is damaged, so your band won&#x27;t run it. Ask the person who made it for a release version.</p></details>
+<h3>Directions on Your Band</h3>
+<details><summary>How do I get directions on my band?</summary><p>1. Connect your band.<br>2. Open the Navigation tab and search for a place.<br>3. Pick Drive, Motorbike, Walk or Cycle, then tap Start.<br>Each turn and a live map show on your band. Band Maps, the app that shows them, installs on your band on its own.</p></details>
+<details><summary>It says “Band Maps isn&#x27;t on your band yet”</summary><p>Band Maps installs on its own a few moments after your band connects. Keep your band connected and close by, wait a minute, then start directions again.</p></details>
+<details><summary>Turns don&#x27;t show on my band</summary><p>Keep Band Maps open on your band while you travel. If you closed it, this app can still send each turn as a notification: in Mi Fitness, turn on notifications for Band.</p></details>
+<details><summary>Does it work when my iPhone is locked?</summary><p>Yes. Turns keep coming while your iPhone is locked. Allow location access when this app asks, so it can follow you.<br>The map on your band shows the area this app saved before you locked your iPhone. To have more map ready, open Settings → Map on Band and turn on Save Map to iPhone.</p></details>
+<details><summary>Can I use a place from Google Maps or Apple Maps?</summary><p>Yes. In Google Maps or Apple Maps, open the place, tap Share, and choose Band. Directions start in this app and show on your band.</p></details>
+<details><summary>Why can&#x27;t transit show on my band?</summary><p>Transit routes have no turn-by-turn steps, so there&#x27;s nothing to show on your band. Drive, Motorbike, Walk and Cycle can.</p></details>
+<details><summary>How do I change the map on my band?</summary><p>Open Map on Band on the Band tab (or in Settings). You can change the map colors, zoom, whether the map rotates as you turn, and how long your band&#x27;s screen stays on after each turn.</p></details>
+<details><summary>Why did directions stop after a few minutes?</summary><p>The free version includes 3 minutes of directions a day. Your route stays ready, so you can keep going with Pro or come back tomorrow.</p></details>
+<h3>Pro</h3>
+<details><summary>What do I get with Pro?</summary><p>Every face, game and utility, installing your own files, and directions with no time limit. Without Pro, you can browse everything, try faces on, and use Band Maps.</p></details>
+<details><summary>I bought Pro but it&#x27;s not unlocked</summary><p>Go to Settings → Restore Purchases. Make sure you&#x27;re signed in with the same Apple Account you bought it with.<br>If it says “Waiting for approval”, a family organizer needs to approve the purchase first. Pro unlocks as soon as they do.</p></details>
+<details><summary>How do I cancel my subscription?</summary><p>Open iPhone Settings, tap your name, then Subscriptions, and choose this app. Pro stays on until the end of the period you paid for.</p></details>
+<h3>Privacy &amp; Mi Fitness</h3>
+<details><summary>Do I still need Mi Fitness?</summary><p>Yes. Mi Fitness pairs your band and keeps your health data. This app works alongside it for faces, apps and directions.</p></details>
+<details><summary>Can this app see my health data?</summary><p>No. From the Mi Fitness folder, this app reads only the small code it needs to talk to your band. It doesn&#x27;t read, copy or upload anything else, and the code stays on your iPhone.</p></details>
+<details><summary>Is this app made by Xiaomi?</summary><p>No. This is an independent app. It isn&#x27;t made, endorsed or supported by Xiaomi.</p></details>
+<h2>Contact</h2>
+<p>Email <a href="mailto:easora.apps@gmail.com">easora.apps@gmail.com</a>. Or in this app, go to Settings → Contact Support.</p>
+<p><a href="privacy.html">Privacy Policy</a></p>
+<p class="muted">This is an independent app and isn't affiliated with or endorsed by Xiaomi.</p>
+</main></body></html>
